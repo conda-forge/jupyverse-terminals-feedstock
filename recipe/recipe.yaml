@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.2.1"
 
 package:
   name: jupyverse-terminals
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-terminals/jupyverse_terminals-${{ version }}.tar.gz
-    sha256: fafe90154b456701b916caacef0ccb5f03594c8c8a69e3b12e333b23f1c50fc0
+    sha256: bef421e4a1cb04c0fb651f1b43bf43b5ee670b9cf1ba8ace8ec9cc2337fd91ae
 
 build:
   noarch: python
